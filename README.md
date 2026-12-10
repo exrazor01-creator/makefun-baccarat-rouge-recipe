@@ -1,6 +1,10 @@
+[![make.fun · u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
+[![rank](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/exrazor01-creator/makefun-baccarat-rouge-recipe/rank.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
+[![reward](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/exrazor01-creator/makefun-baccarat-rouge-recipe/reward.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
+
 # Baccarat Rouge 540 — Home Recipe
 
-make.fun bounty entry: `u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670`
+make.fun bounty entry: [u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
 ("Baccarat Rouge 540: Write the Home Recipe", $2, 10 paid places).
 
 `main.py` (pure Python standard library, no dependencies) writes one
@@ -20,6 +24,8 @@ gate itself: the output is 1–1000 characters of UTF-8 text.
 ```sh
 python3 main.py        # writes /output/entry.txt
 ```
+
+Built by [@exrazoor](https://make.fun) — referral code `9taf1vak`.
 
 ## License
 
